@@ -1,12 +1,14 @@
 <div align="center">
 
+<img src="assets/banner.png" width="100%" alt="DIABLE by vinsmoke">
+
 <img src="assets/logo.png" width="96" alt="DIABLE logo">
 
 # DIABLE
 
 Music lighting, a Dynamic Island and live lyrics for Windows.
 
-[![Download for Windows](https://img.shields.io/github/v/release/ayaanoski/diable-by-vinsmoke?label=Download%20for%20Windows&style=for-the-badge&color=E8A34D&labelColor=1a1a1d)](https://github.com/ayaanoski/diable-by-vinsmoke/releases/latest)
+[![Download for Windows](https://img.shields.io/github/v/release/ayaanoski/diable-by-vinsmoke?label=Download%20for%20Windows&style=for-the-badge&color=3D6FE0&labelColor=1a1a1d)](https://github.com/ayaanoski/diable-by-vinsmoke/releases/latest)
 
 <sub>Windows 10 (1903+) and 11 · 64-bit · free · no account</sub>
 
