@@ -2,7 +2,7 @@
 
 
 
-<img src="assets/logo.png" width="96" alt="DIABLE logo">
+<img src="assets/circle-logo.png" width="96" alt="DIABLE logo">
 
 # DIABLE
 
